@@ -29,6 +29,9 @@ If we use Hibernate as a persistence framework we can use the property "hibernat
 The possible values ​​are the same as those defined by the java.sql.Connection interface :
 
 1: READ UNCOMMITTED
+
 2: READ COMMITTED
+
 4: REPEATABLE READ
+
 8: SERIALIZABLE
