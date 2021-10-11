@@ -3,7 +3,7 @@ The isolation level is one of the database-level settings that most of the time 
 
 We could say that it determines the way in which the data is "locked" or isolated from other processes while being accessed, that is, it defines how and when the changes made by a transaction are visible by other concurrent operations, influencing the following anomalies:
 
-1. ### Dirty Reads: Occurs when a transaction reads data modified by other concurrent processes that have not yet been committed, that is why it is called dirty reading.
+1. ### Dirty Reads ###: Occurs when a transaction reads data modified by other concurrent processes that have not yet been committed, that is why it is called dirty reading.
 
 2. ### Nonrepeatable Reads: It occurs when the same record is read more than once within a transaction and the data obtained is different, probably because another concurrent process updated them.
 
